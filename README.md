@@ -1,0 +1,33 @@
+# 留影特快 · Memory Rail
+
+[![留影特快，一张开往那年夏天的车票](images/share.jpg)](https://www.kkagentos.cn/rail/)
+
+上次坐在你旁边的那个人，还留着那趟旅行的照片吗？
+
+带上 1 到 9 张照片，把站名、日期和旁白写成你们的故事。橘猫睡在车窗边，车外掠过海岸、雪山或雨夜的霓虹。到站时，挑一张封面，留下一张纪念车票，或把整趟旅程导出成一段竖屏短片。
+
+**[在线试坐](https://www.kkagentos.cn/rail/play/)**　·　[先看 14 秒样片](https://www.kkagentos.cn/rail/media/ride.mp4)　·　[安卓试乘版](https://github.com/KKCHANNEL-kk/memoryrail/releases/latest)　·　[照片与隐私](https://www.kkagentos.cn/rail/privacy.html)
+
+![车窗下的三条路线](images/routes.png)
+
+## 怎么坐这趟车
+
+1. 在窗户下方选一条路线。点窗边的猫，看看它会不会醒。
+2. 选照片，长按拖动换顺序。点照片可以写旁白。把终点站换成你最想回去的地方。
+3. 检票出发，按一下画面暂停，左右轻扫换站。到站后生成票根或短片。要在同一台设备重看，可以点「放入票夹」。
+
+## 试乘说明
+
+- 网页和安卓预览版三条线路都可以免费体验，没有注册、广告或扣款。暂未在手机厂商应用商店上架。
+- 安卓包适合 Android 7.0 及以上的 64 位 ARM 手机。选择适配的发行文件，校验签名及文件摘要。浏览器体验无需安装。
+- 照片和输入的文字在本机处理。清除浏览器数据或卸载应用会丢失相应票夹，请自行留存原图。
+- 票根为 PNG。短片默认是无声 H.264 MP4，不支持相应视频编码的浏览器可尝试 GIF。部分内置浏览器对选图和下载有限制。
+- 这里提供应用发行包、示例和反馈入口。项目源代码与签名材料不在本仓库。
+
+## 想听听你的乘车体验
+
+[给两条线路的买断方案投票](https://memoryrail.centeredmuffin2048.chatgpt.site/)　·　[反馈使用问题](https://github.com/KKCHANNEL-kk/memoryrail/issues/new)
+
+价格意见只用于判断有没有人愿意购买。不会创建订单，也不会要求联系方式。反馈问题时写明设备、系统版本和出错步骤即可，请勿附私人照片。
+
+[![在手机上打开留影特快](images/qr.png)](https://www.kkagentos.cn/rail/)
