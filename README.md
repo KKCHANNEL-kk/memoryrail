@@ -14,6 +14,12 @@
 
 ![车窗下的三条路线](images/routes.png)
 
+## [回信车票集 · 48 张免费车票](https://www.kkagentos.cn/rail/postcards/)
+
+还没有想好写什么，可以直接选一张。三种窗景，每种心意都有去程和回程。长按车票存图，或复制拆信链接，自己发给想念的人。
+
+[跨年](https://www.kkagentos.cn/rail/postcards/#02)　·　[生日](https://www.kkagentos.cn/rail/postcards/#06)　·　[想你](https://www.kkagentos.cn/rail/postcards/#16)　·　[旅行](https://www.kkagentos.cn/rail/postcards/#18)　·　[谢谢](https://www.kkagentos.cn/rail/postcards/#26)　·　[纪念日](https://www.kkagentos.cn/rail/postcards/#34)　·　[毕业](https://www.kkagentos.cn/rail/postcards/#36)　·　[回家](https://www.kkagentos.cn/rail/postcards/#44)
+
 ## 把第二句话藏进车票
 
 在手机网页里选一扇窗、选一段话，再加一张合影。生成图片后发给朋友。朋友可以长按识别图片中的二维码，轻点信封，拆开第二句话，还能自己做一张回程票发回来。
