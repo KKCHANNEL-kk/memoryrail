@@ -26,9 +26,13 @@
 - 票根为 PNG。短片默认是无声 H.264 MP4，不支持相应视频编码的浏览器可尝试 GIF。部分内置浏览器对选图和下载有限制。
 - 这里提供应用发行包、示例和反馈入口。项目源代码与签名材料不在本仓库。
 
+## 给你留了个靠窗的座
+
+打开[三张邀请海报](https://www.kkagentos.cn/rail/#invite)，挑一张发给朋友。也可以看[23 秒邀请短片](https://www.kkagentos.cn/rail/media/memoryrail-share.mp4)。在轻量车厢做完票根或短片，点「邀朋友坐同一条线」分享线路链接。链接不带照片和写在车票上的话。
+
 ## 想听听你的乘车体验
 
-[给两条线路的买断方案投票](https://memoryrail.centeredmuffin2048.chatgpt.site/)　·　[反馈使用问题](https://github.com/KKCHANNEL-kk/memoryrail/issues/new)
+[雪国、雨夜两条线路买断值 18 元吗？匿名投票](https://my.feishu.cn/share/base/form/shrcnPTDgLHEY5RRYBGQNAOD5Bm)　·　[反馈使用问题](https://github.com/KKCHANNEL-kk/memoryrail/issues/new)
 
 价格意见只用于判断有没有人愿意购买。不会创建订单，也不会要求联系方式。反馈问题时写明设备、系统版本和出错步骤即可，请勿附私人照片。
 
