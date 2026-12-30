@@ -6,15 +6,17 @@
 
 带上 1 到 9 张照片，把站名、日期和旁白写成你们的故事。橘猫睡在车窗边，车外掠过海岸、雪山或雨夜的霓虹。到站时，挑一张封面，留下一张纪念车票，或把整趟旅程导出成一段竖屏短片。
 
-**[在线试坐](https://www.kkagentos.cn/rail/play/)**　·　[先看 14 秒样片](https://www.kkagentos.cn/rail/media/ride.mp4)　·　[安卓试乘版](https://github.com/KKCHANNEL-kk/memoryrail/releases/latest)　·　[照片与隐私](https://www.kkagentos.cn/rail/privacy.html)
+**[在线试坐](https://www.kkagentos.cn/rail/quick/)**　·　[先看 14 秒样片](https://www.kkagentos.cn/rail/media/ride.mp4)　·　[安卓试乘版](https://github.com/KKCHANNEL-kk/memoryrail/releases/latest)　·　[照片与隐私](https://www.kkagentos.cn/rail/privacy.html)
 
 ![车窗下的三条路线](images/routes.png)
 
 ## 怎么坐这趟车
 
 1. 在窗户下方选一条路线。点窗边的猫，看看它会不会醒。
-2. 选照片，长按拖动换顺序。点照片可以写旁白。把终点站换成你最想回去的地方。
-3. 检票出发，按一下画面暂停，左右轻扫换站。到站后生成票根或短片。要在同一台设备重看，可以点「放入票夹」。
+2. 选几张照片，点照片写旁白或调整顺序。把终点站换成你最想回去的地方。
+3. 检票出发，按一下画面暂停，用前后按钮换站。到站后生成票根或短片。要在同一台设备重看，可以点「放入票夹」。
+
+想在路上用？打开[轻量车厢](https://www.kkagentos.cn/rail/quick/)，点右上角「···」再点「缓存离线车厢」。缓存完成后可在断网时制作。可以通过兼容浏览器的菜单把它添加到主屏幕。[原版车厢](https://www.kkagentos.cn/rail/play/)仍可使用，同一浏览器里的车票可以互相打开。
 
 ## 试乘说明
 
