@@ -2,11 +2,13 @@
 
 [![留影特快，一张开往那年夏天的车票](images/share.jpg)](https://www.kkagentos.cn/rail/)
 
+**[年末列车 · 把 2026 做成一张车票](https://www.kkagentos.cn/rail/annual.html)**　·　[免费开始](https://www.kkagentos.cn/rail/quick/?line=1&year=2026&edit=1)　·　[邀请海报](https://www.kkagentos.cn/rail/media/year-card.jpg)
+
 上次坐在你旁边的那个人，还留着那趟旅行的照片吗？
 
 带上 1 到 9 张照片，把站名、日期和旁白写成你们的故事。橘猫睡在车窗边，车外掠过海岸、雪山或雨夜的霓虹。到站时，挑一张封面，留下一张纪念车票，或把整趟旅程导出成一段竖屏短片。
 
-**[在线试坐](https://www.kkagentos.cn/rail/quick/)**　·　[先看 14 秒样片](https://www.kkagentos.cn/rail/media/ride.mp4)　·　[安卓试乘版](https://github.com/KKCHANNEL-kk/memoryrail/releases/latest)　·　[照片与隐私](https://www.kkagentos.cn/rail/privacy.html)
+**[在线试坐](https://www.kkagentos.cn/rail/quick/)**　·　[先看 14 秒样片](https://www.kkagentos.cn/rail/media/ride.mp4)　·　[安卓试乘版](https://github.com/KKCHANNEL-kk/memoryrail/releases/latest)　·　[照片与隐私](https://www.kkagentos.cn/rail/privacy.html)　·　[PWAStore 网页应用目录](https://pwastore.io/app/liu-ying-te-kuai-hui-yi-lie-che)
 
 ![车窗下的三条路线](images/routes.png)
 
@@ -29,6 +31,12 @@
 ## 给你留了个靠窗的座
 
 打开[三张邀请海报](https://www.kkagentos.cn/rail/#invite)，挑一张发给朋友。也可以看[23 秒邀请短片](https://www.kkagentos.cn/rail/media/memoryrail-share.mp4)。在轻量车厢做完票根或短片，点「邀朋友坐同一条线」分享线路链接。链接不带照片和写在车票上的话。
+
+## 一年十二个月，会留下哪十二张？
+
+[看 12 站相册](https://www.kkagentos.cn/rail/media/year-album.png)　·　[看 35 秒样片](https://www.kkagentos.cn/rail/media/year-film.mp4)　·　[说说 18 元一次买断合不合适](https://my.feishu.cn/share/base/form/shrcnKmW8D6N2XRfXYTmTRl3Wm3)
+
+这是安卓珍藏版用示例插画导出的效果，网页视频已压缩。珍藏版仍在测试，尚未开售。免费版当前支持每趟最多 9 张照片，年末网页能自动填好日期和站名。
 
 ## 想听听你的乘车体验
 
